@@ -54,4 +54,4 @@ This project demonstrates how to use Tesseract OCR for extracting text from imag
 ## Contact
 
 For questions or feedback, please contact:
-- **Joshua Peter**: [josh19peter96@gmail.com](mailto:josh19peter96@gmail.com)
+- **Joshua Peter Polaprayil**: [josh19peter96@gmail.com](mailto:josh19peter96@gmail.com)
